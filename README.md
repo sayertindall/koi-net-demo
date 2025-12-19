@@ -164,3 +164,44 @@ If you want this repository to look real for a demo, consider:
 ## License
 
 This repository is provided as demo material. Replace this section with your project’s actual licensing terms.
+
+---
+
+# Addendum: Updates as of December 2025
+
+This addendum provides recent developments in Somalia as of late 2025, supplementing the high-level background in the main README. It focuses on key changes in governance, security, economy, and humanitarian contexts, which may impact datasets, analysis, or demo projects involving Somalia.
+
+## Governance and Political Landscape
+
+In 2025, Somalia has advanced toward democratic reforms with preparations for its first one-person-one-vote elections since 1969. Voter registration campaigns began in April, targeting local elections in June and state/federal polls in subsequent phases. However, tensions between the federal government and federal member states (particularly Puntland and Jubaland) have intensified over electoral models and constitutional processes. Disputes escalated into armed clashes in some regions, and opposition groups have raised concerns about unilateral decisions, potentially threatening inclusive participation in 2026 federal elections.
+
+Somalia began a two-year term on the UN Security Council (2025-2026), enhancing its international diplomatic role. Regional tensions persist, notably with Ethiopia over the latter's Memorandum of Understanding with Somaliland.
+
+## Security Context
+
+Al-Shabaab launched a major offensive in early 2025 (including the Shabelle offensive), regaining territory in central and southern regions, reversing prior government gains, and approaching within 50-100 km of Mogadishu in some areas. High-profile attacks included assassination attempts on the president and sieges on key towns. The group has exploited political divisions and security gaps during the transition from ATMIS (ended December 2024) to the new AUSSOM mission, which faces funding shortfalls (only ~27% secured for 2025).
+
+Islamic State-Somalia has grown in influence, particularly in Puntland, with increased foreign fighter influx. U.S. airstrikes and Somali operations continue, but overall insecurity has risen, affecting mobility, aid access, and civilian safety. For demo modeling, security should incorporate dynamic risk layers with potential vacuums from mission transitions.
+
+## Economy
+
+Economic growth slowed to around 3-4% in 2025 (down from higher estimates earlier), impacted by foreign aid reductions, climate shocks, and insecurity. Positive notes include sustained remittances, livestock trade recovery in some areas, and post-HIPC reforms supporting fiscal improvements. The National Transformation Plan (2025-2029) emphasizes diversification into digital tech, agribusiness, fisheries, and energy.
+
+Inflation has moderated in some metrics, but aid uncertainty dampens private consumption and investment. For data projects, track aid flows and remittance dependencies as key variables.
+
+## Society, Humanitarian Context, and Development Themes
+
+Humanitarian needs remain high, with ~5.98 million people requiring assistance in 2025 (down slightly from prior years due to methodological shifts and some rainfall improvements). However, La Niña-linked drier conditions have worsened drought in northern/central areas, projecting 4.4 million in acute food insecurity and 1.85 million children acutely malnourished by year-end/mid-2026.
+
+Displacement stands at ~3.5 million, driven by conflict, climate, and evictions. Funding gaps have forced response plan revisions, scaling back targets significantly. Climate resilience, cholera outbreaks, and access constraints continue as intersecting challenges.
+
+In demo datasets, incorporate updated IPC phases, displacement figures, and funding trackers to reflect volatility.
+
+## Somalia in Data and Mapping Projects (Updated Notes)
+
+Recent events highlight evolving administrative and control dynamics:
+- Monitor shifting frontlines and Al-Shabaab influence zones (e.g., expanded in Middle/Lower Shabelle).
+- Track AUSSOM deployment and funding status for security overlays.
+- Use time-stamped sources for electoral boundaries and voter data amid political disputes.
+
+This addendum is for demo purposes and draws from open sources as of December 2025; actual projects should verify with latest reports from UN OCHA, World Bank, ACLED, or similar.
